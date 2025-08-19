@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Previsão do Tempo</h1>
+        
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Digite o nome da cidade">
+            <button id="search-btn"><i class="bi bi-search"></i></button>
+        </div>
+        
+        <div class="weather-container">
+
+            <div class="current-weather">
+
+                <div class="location">
+
+                    <h2 id="city-name">----</h2>
+
+                    <p id="current-date">--/--/----</p>
+
+                </div>
+
+                <div class="main-info">
+
+                    <div class="temperature">
+
+                        <span id="current-temp">--</span>
+
+                        <span class="unit">&deg;C</span>
+
+                    </div>
+
+                    <div class="weather-condition">
+
+                        <img id="weather-icon" src="" alt="Ícone do tempo atual">
+
+                        <p id="condition-text">----</p>
+
+                    </div>
+
+                </div>
+
+                <div class="details">
+
+                    <div class="detail-item">
+
+                        <i class="fas fa-tint"></i>
+
+                        <span id="humidity">--%</span>
+
+                    </div>
+
+                    <div class="detail-item">
+
+                        <i class="fas fa-wind"></i>
+
+                        <span id="wind">-- km/h</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+            
+            <div class="forecast" id="forecast-container">
+                <!-- Previsão para os próximos dias será inserida aqui -->
+            </div>
+        </div>
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
